@@ -1,0 +1,8 @@
+[org.gnome.desktop.background]
+picture-options='zoom'
+picture-uri='file:///usr/share/images/desktop-base/desktop-background.xml'
+picture-uri-dark='file:///usr/share/images/desktop-base/desktop-background.xml'
+
+[org.gnome.desktop.screensaver]
+picture-options='zoom'
+picture-uri='file:///usr/share/images/desktop-base/desktop-lockscreen.xml'
