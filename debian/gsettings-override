@@ -1,7 +1,7 @@
 [org.gnome.desktop.background]
 picture-options='zoom'
 picture-uri='file:///usr/share/images/desktop-base/desktop-background.xml'
-picture-uri-dark='file:///usr/share/images/desktop-base/desktop-background.xml'
+picture-uri-dark='file:///usr/share/backgrounds/gnome/policorp-bg04.jpg'
 
 [org.gnome.desktop.screensaver]
 picture-options='zoom'
