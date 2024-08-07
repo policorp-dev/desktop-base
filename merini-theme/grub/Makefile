@@ -1,4 +1,4 @@
-dir = usr/share/desktop-base/polilinux-theme/grub
+dir = usr/share/desktop-base/merini-theme/grub
 
 .PHONY: build clean install
 
