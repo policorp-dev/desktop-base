@@ -44,10 +44,6 @@ joy-inksplat 1280x1024.svg
 joy-inksplat 1600x1200.svg
 joy-inksplat 1920x1080.svg
 joy-inksplat 1920x1200.svg
-spacefun 1280x720.svg
-spacefun 1280x1024.svg
-spacefun 1920x1080.svg
-spacefun 1920x1200.svg
 EOF
     # *Last* remove background *highest priority* alternatives for active theme
     update-alternatives --remove desktop-background /usr/share/desktop-base/active-theme/wallpaper/contents/images/1920x1080.svg
@@ -67,7 +63,6 @@ softwaves
 lines
 joy
 joy-inksplat
-spacefun
 EOF
     # *Lastly* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -88,7 +83,6 @@ moonlight
 softwaves
 lines
 joy
-spacefun
 EOF
     # *Last* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -110,7 +104,6 @@ softwaves
 lines
 joy
 joy-inksplat
-spacefun
 EOF
     # *Last* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -133,7 +126,6 @@ softwaves background.svg
 lines background.svg
 lines background-nologo.svg
 joy background.svg
-spacefun background.svg
 EOF
     # *Last* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -160,8 +152,6 @@ lines 4x3
 lines 16x9
 joy 4x3
 joy 16x9
-spacefun 4x3
-spacefun 16x9
 EOF
     ## *Lastly* remove *highest priority* alternative
     num_grub_efi_installed=$(dpkg-query --list "grub-efi*" 2> /dev/null | grep "^i" | wc -l)
@@ -196,7 +186,6 @@ softwaves
 lines
 joy
 joy-inksplat
-spacefun
 EOF
     ## *Lastly* remove *highest priority* alternative
     update-alternatives --remove \

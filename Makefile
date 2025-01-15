@@ -5,7 +5,6 @@ GRUB_THEMES=emerald-theme/grub\
 	softwaves-theme/grub\
 	lines-theme/grub\
 	joy-theme/grub\
-	spacefun-theme/grub
 DEFAULT_BACKGROUND=desktop-background
 
 PIXMAPS=$(wildcard pixmaps/*.png)
@@ -81,30 +80,6 @@ install-local:
 
 	# GNOME background descriptors
 	mkdir -p $(DESTDIR)/usr/share/gnome-background-properties
-
-
-	# Space Fun theme (Squeeze’s default)
-	### Plymouth theme
-	install -d $(DESTDIR)/usr/share/plymouth/themes/spacefun
-	$(INSTALL_DATA) $(wildcard spacefun-theme/plymouth/*) $(DESTDIR)/usr/share/plymouth/themes/spacefun
-	install -d $(DESTDIR)/usr/share/desktop-base/spacefun-theme
-	cd $(DESTDIR)/usr/share/desktop-base/spacefun-theme && ln -s /usr/share/plymouth/themes/spacefun plymouth
-	### Login background
-	install -d $(DESTDIR)/usr/share/desktop-base/spacefun-theme/login
-	$(INSTALL_DATA) $(wildcard spacefun-theme/login/*) $(DESTDIR)/usr/share/desktop-base/spacefun-theme/login
-
-	### Wallpapers
-	install -d $(DESTDIR)/usr/share/desktop-base/spacefun-theme/wallpaper/contents/images
-	$(INSTALL_DATA) spacefun-theme/wallpaper/metadata.json $(DESTDIR)/usr/share/desktop-base/spacefun-theme/wallpaper
-	$(INSTALL_DATA) spacefun-theme/wallpaper/gnome-background.xml $(DESTDIR)/usr/share/desktop-base/spacefun-theme/wallpaper
-	$(INSTALL_DATA) $(wildcard spacefun-theme/wallpaper/contents/images/*) $(DESTDIR)/usr/share/desktop-base/spacefun-theme/wallpaper/contents/images/
-	$(INSTALL_DATA) spacefun-theme/gnome-wp-list.xml $(DESTDIR)/usr/share/gnome-background-properties/debian-spacefun.xml
-	# Wallpaper symlink for KDE
-	install -d $(DESTDIR)/usr/share/wallpapers
-	cd $(DESTDIR)/usr/share/wallpapers && ln -s /usr/share/desktop-base/spacefun-theme/wallpaper SpaceFun
-
-	### Lockscreen (same as wallpaper)
-	cd $(DESTDIR)/usr/share/desktop-base/spacefun-theme && ln -s wallpaper lockscreen
 
 
 	# Joy theme (Wheezy’s default)
