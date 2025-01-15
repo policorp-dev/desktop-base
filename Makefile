@@ -1,13 +1,13 @@
 GRUB_THEMES=emerald-theme/grub\
-	merini-theme/grub
+	    merini-theme/grub
 DEFAULT_BACKGROUND=desktop-background
 
 PIXMAPS=$(wildcard pixmaps/*.png)
 DESKTOPFILES=$(wildcard *.desktop)
 
 .PHONY: all clean install install-local
-all: build-grub 
-clean: clean-grub
+all: build-grub build-emblems build-logos
+clean: clean-grub clean-emblems clean-logos
 
 .PHONY: build-grub clean-grub install-grub
 build-grub clean-grub install-grub:
@@ -29,13 +29,13 @@ build-logos clean-logos install-logos:
 	$(MAKE) $$target -C debian-logos || exit 1;
 
 
-install: install-grub  install-local
+install: install-grub install-emblems install-logos install-local
 
 install-local:
 	# debian logo in circle as default user face icon
-	#install -d $(DESTDIR)/etc/skel
-	#$(INSTALL_DATA) defaults/common/etc/skel/.face $(DESTDIR)/etc/skel
-	#cd $(DESTDIR)/etc/skel && ln -s .face .face.icon
+	install -d $(DESTDIR)/etc/skel
+	$(INSTALL_DATA) defaults/common/etc/skel/.face $(DESTDIR)/etc/skel
+	cd $(DESTDIR)/etc/skel && ln -s .face .face.icon
 
 	# background files
 	mkdir -p $(DESTDIR)/usr/share/images/desktop-base
@@ -76,32 +76,6 @@ install-local:
 	# GNOME background descriptors
 	mkdir -p $(DESTDIR)/usr/share/gnome-background-properties
 
-	
-####Merini theme 
-		
-	### Wallpapers
-	install -d $(DESTDIR)/usr/share/desktop-base/merini-theme/wallpaper/contents/images
-	$(INSTALL_DATA) merini-theme/wallpaper/metadata.desktop $(DESTDIR)/usr/share/desktop-base/merini-theme/wallpaper
-	$(INSTALL_DATA) merini-theme/wallpaper/gnome-background.xml $(DESTDIR)/usr/share/desktop-base/merini-theme/wallpaper
-	$(INSTALL_DATA) $(wildcard merini-theme/wallpaper/contents/images/*) $(DESTDIR)/usr/share/desktop-base/merini-theme/wallpaper/contents/images/
-	#$(INSTALL_DATA) spacefun-theme/gnome-wp-list.xml $(DESTDIR)/usr/share/gnome-background-properties/debian-spacefun.xml
-	# Wallpaper symlink for KDE
-	install -d $(DESTDIR)/usr/share/wallpapers
-	cd $(DESTDIR)/usr/share/wallpapers && ln -s /usr/share/desktop-base/merini-theme/wallpaper Merini
-        
-	### Lockscreen
-	install -d $(DESTDIR)/usr/share/desktop-base/merini-theme/lockscreen/contents/images
-	$(INSTALL_DATA) merini-theme/lockscreen/metadata.desktop $(DESTDIR)/usr/share/desktop-base/merini-theme/lockscreen
-	$(INSTALL_DATA) merini-theme/lockscreen/gnome-background.xml $(DESTDIR)/usr/share/desktop-base/merini-theme/lockscreen
-	$(INSTALL_DATA) $(wildcard merini-theme/lockscreen/contents/images/*) $(DESTDIR)/usr/share/desktop-base/merini-theme/lockscreen/contents/images/
-	# Lock screen symlink for KDE
-	install -d $(DESTDIR)/usr/share/wallpapers
-	cd $(DESTDIR)/usr/share/wallpapers && ln -s /usr/share/desktop-base/merini-theme/lockscreen MeriniLockScreen
- 
-	### Login background
-	install -d $(DESTDIR)/usr/share/desktop-base/merini-theme/login
-	$(INSTALL_DATA) $(wildcard merini-theme/login/*) $(DESTDIR)/usr/share/desktop-base/merini-theme/login
-
 	# emerald theme (Bookworm’s default)
 	### Plymouth theme
 	install -d $(DESTDIR)/usr/share/plymouth/themes/emerald
@@ -133,6 +107,31 @@ install-local:
 	# Lock screen symlink for KDE
 	install -d $(DESTDIR)/usr/share/wallpapers
 	cd $(DESTDIR)/usr/share/wallpapers && ln -s /usr/share/desktop-base/emerald-theme/wallpaper emerald_wallpaper
+
+####Merini theme
+
+	### Wallpapers
+	install -d $(DESTDIR)/usr/share/desktop-base/merini-theme/wallpaper/contents/images
+	$(INSTALL_DATA) merini-theme/wallpaper/metadata.desktop $(DESTDIR)/usr/share/desktop-base/merini-theme/wallpaper
+	$(INSTALL_DATA) merini-theme/wallpaper/gnome-background.xml $(DESTDIR)/usr/share/desktop-base/merini-theme/wallpaper
+	$(INSTALL_DATA) $(wildcard merini-theme/wallpaper/contents/images/*) $(DESTDIR)/usr/share/desktop-base/merini-theme/wallpaper/contents/images/
+	#$(INSTALL_DATA) spacefun-theme/gnome-wp-list.xml $(DESTDIR)/usr/share/gnome-background-properties/debian-spacefun.xml
+	# Wallpaper symlink for KDE
+	install -d $(DESTDIR)/usr/share/wallpapers
+	cd $(DESTDIR)/usr/share/wallpapers && ln -s /usr/share/desktop-base/merini-theme/wallpaper Merini
+
+	### Lockscreen
+	install -d $(DESTDIR)/usr/share/desktop-base/merini-theme/lockscreen/contents/images
+	$(INSTALL_DATA) merini-theme/lockscreen/metadata.desktop $(DESTDIR)/usr/share/desktop-base/merini-theme/lockscreen
+	$(INSTALL_DATA) merini-theme/lockscreen/gnome-background.xml $(DESTDIR)/usr/share/desktop-base/merini-theme/lockscreen
+	$(INSTALL_DATA) $(wildcard merini-theme/lockscreen/contents/images/*) $(DESTDIR)/usr/share/desktop-base/merini-theme/lockscreen/contents/images/
+	# Lock screen symlink for KDE
+	install -d $(DESTDIR)/usr/share/wallpapers
+	cd $(DESTDIR)/usr/share/wallpapers && ln -s /usr/share/desktop-base/merini-theme/lockscreen MeriniLockScreen
+
+	### Login background
+	install -d $(DESTDIR)/usr/share/desktop-base/merini-theme/login
+	$(INSTALL_DATA) $(wildcard merini-theme/login/*) $(DESTDIR)/usr/share/desktop-base/merini-theme/login
 
 
 include Makefile.inc

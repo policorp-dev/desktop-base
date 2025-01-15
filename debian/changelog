@@ -1,20 +1,49 @@
-desktop-base (12.Policorp-6) unstable; urgency=medium
+desktop-base (13.Policorp-1) stable; urgency=medium
 
-  * Alterada imagem tema escuro
+  * Updated in Policorp
 
- -- Edson Juliano Drosdeck <edson@policorp.com.br>  Tue, 16 Jul 2024 13:31:20 -0300
+ -- Edson Juliano Drosdeck <edson@policorp.com.br>  Wed, 15 Jan 2025 14:45:22 +0000
 
-desktop-base (12.Policorp-5) unstable; urgency=medium
+desktop-base (13.0.0~pre1) unstable; urgency=medium
 
-  * Removido tema spacefun
+  [ Simon McVittie ]
+  * Emerald: Remove Debian major version number from backgrounds.
+    We have been in the Debian 13 cycle for more than a year now, so it seems
+    inappropriate to identify testing/unstable installations as Debian 12.
+    (Helps: #1038660)
+  * Homeworld: Remove major version number from grub background.
+    This seems to have been missed during #989822.
 
- -- Edson Juliano Drosdeck <edson@policorp.com.br>  Tue, 11 Apr 2023 11:05:12 -0300
+  [ Aurélien COUDERC ]
+  * Drop obsolete lintian overrides.
+  * Bump Standards-Version to 4.7.0, no change required.
+  * Switch from debian/compat to debhelper-compat build dependency.
+  * Drop custom gitlab-ci.yml config file and switch to default salsa-ci
+    pipeline.
 
-desktop-base (12.Policorp-4) unstable; urgency=medium
+ -- Aurélien COUDERC <coucouf@debian.org>  Tue, 03 Sep 2024 09:02:06 +0200
 
-  * Adicionado polilinux-theme
+desktop-base (12.0.6+nmu1) unstable; urgency=medium
 
- -- Edson Juliano Drosdeck <edson@policorp.com.br>  Tue, 21 Mar 2023 14:17:51 -0400
+  * Non-maintainer upload.
+  * prerm: Remove the emerald alternatives, too.  (Closes: #1035431)
+
+ -- Andreas Beckmann <anbe@debian.org>  Fri, 30 Jun 2023 12:36:56 +0200
+
+desktop-base (12.0.6) unstable; urgency=medium
+
+  * Fix LUKS password not being shown in multi-screen setup with mixed aspect
+    ratios.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Thu, 13 Apr 2023 21:58:23 +0200
+
+desktop-base (12.0.5) unstable; urgency=medium
+
+  * Make the GDM Debian footer slightly smaller.
+  * Even lighter Debian 12 text on emerald grub to improve grub text
+    readability.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 01 Mar 2023 23:22:32 +0100
 
 desktop-base (12.0.4) unstable; urgency=medium
 
