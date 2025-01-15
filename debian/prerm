@@ -18,7 +18,6 @@ if [ "$1" = "remove" ] || [ "$1" = "deconfigure" ]; then
     done << EOF
 emerald 1920x1080.svg
 homeworld 1920x1080.svg
-futureprototype 1920x1080.svg
 EOF
     # *Last* remove background *highest priority* alternatives for active theme
     update-alternatives --remove desktop-background /usr/share/desktop-base/active-theme/wallpaper/contents/images/1920x1080.svg
@@ -32,7 +31,6 @@ EOF
     done << EOF
 emerald
 homeworld
-futureprototype
 EOF
     # *Lastly* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -48,7 +46,6 @@ EOF
     done << EOF
 emerald
 homeworld
-futureprototype
 EOF
     # *Last* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -64,7 +61,6 @@ EOF
     done << EOF
 emerald
 homeworld
-futureprototype
 EOF
     # *Last* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -81,7 +77,6 @@ EOF
     done << EOF
 emerald background.svg
 homeworld background.svg
-futureprototype background.svg
 EOF
     # *Last* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -98,8 +93,6 @@ emerald 4x3
 emerald 16x9
 homeworld 4x3
 homeworld 16x9
-futureprototype 4x3
-futureprototype 16x9
 EOF
     ## *Lastly* remove *highest priority* alternative
     num_grub_efi_installed=$(dpkg-query --list "grub-efi*" 2> /dev/null | grep "^i" | wc -l)
@@ -128,7 +121,6 @@ EOF
             /usr/share/desktop-base/$theme-theme
     done << EOF
 emerald
-futureprototype
 EOF
     ## *Lastly* remove *highest priority* alternative
     update-alternatives --remove \
