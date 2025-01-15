@@ -2,7 +2,6 @@ GRUB_THEMES=emerald-theme/grub\
 	homeworld-theme/grub\
 	futureprototype-theme/grub\
 	moonlight-theme/grub\
-	softwaves-theme/grub\
 DEFAULT_BACKGROUND=desktop-background
 
 PIXMAPS=$(wildcard pixmaps/*.png)
@@ -78,36 +77,7 @@ install-local:
 
 	# GNOME background descriptors
 	mkdir -p $(DESTDIR)/usr/share/gnome-background-properties
-
-	# Soft waves theme (Stretch’s default)
-	### Plymouth theme
-	install -d $(DESTDIR)/usr/share/plymouth/themes/softwaves
-	$(INSTALL_DATA) $(wildcard softwaves-theme/plymouth/*) $(DESTDIR)/usr/share/plymouth/themes/softwaves
-	install -d $(DESTDIR)/usr/share/desktop-base/softwaves-theme
-	cd $(DESTDIR)/usr/share/desktop-base/softwaves-theme && ln -s /usr/share/plymouth/themes/softwaves plymouth
-	### Login background
-	install -d $(DESTDIR)/usr/share/desktop-base/softwaves-theme/login
-	$(INSTALL_DATA) $(wildcard softwaves-theme/login/*) $(DESTDIR)/usr/share/desktop-base/softwaves-theme/login
-
-	### Wallpapers
-	install -d $(DESTDIR)/usr/share/desktop-base/softwaves-theme/wallpaper/contents/images
-	$(INSTALL_DATA) softwaves-theme/wallpaper/metadata.json $(DESTDIR)/usr/share/desktop-base/softwaves-theme/wallpaper
-	$(INSTALL_DATA) softwaves-theme/wallpaper/gnome-background.xml $(DESTDIR)/usr/share/desktop-base/softwaves-theme/wallpaper
-	$(INSTALL_DATA) $(wildcard softwaves-theme/wallpaper/contents/images/*) $(DESTDIR)/usr/share/desktop-base/softwaves-theme/wallpaper/contents/images/
-	$(INSTALL_DATA) softwaves-theme/gnome-wp-list.xml $(DESTDIR)/usr/share/gnome-background-properties/debian-softwaves.xml
-	# Wallpaper symlink for KDE
-	install -d $(DESTDIR)/usr/share/wallpapers
-	cd $(DESTDIR)/usr/share/wallpapers && ln -s /usr/share/desktop-base/softwaves-theme/wallpaper SoftWaves
-
-	### Lockscreen
-	install -d $(DESTDIR)/usr/share/desktop-base/softwaves-theme/lockscreen/contents/images
-	$(INSTALL_DATA) softwaves-theme/lockscreen/metadata.json $(DESTDIR)/usr/share/desktop-base/softwaves-theme/lockscreen
-	$(INSTALL_DATA) softwaves-theme/lockscreen/gnome-background.xml $(DESTDIR)/usr/share/desktop-base/softwaves-theme/lockscreen
-	$(INSTALL_DATA) $(wildcard softwaves-theme/lockscreen/contents/images/*) $(DESTDIR)/usr/share/desktop-base/softwaves-theme/lockscreen/contents/images/
-	# Lock screen symlink for KDE
-	install -d $(DESTDIR)/usr/share/wallpapers
-	cd $(DESTDIR)/usr/share/wallpapers && ln -s /usr/share/desktop-base/softwaves-theme/lockscreen SoftWavesLockScreen
-
+	
 	# futurePrototype theme (Buster’s default)
 	### Plymouth theme
 	install -d $(DESTDIR)/usr/share/plymouth/themes/futureprototype

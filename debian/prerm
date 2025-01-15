@@ -20,15 +20,6 @@ emerald 1920x1080.svg
 homeworld 1920x1080.svg
 futureprototype 1920x1080.svg
 moonlight 1920x1080.svg
-softwaves 1024x768.svg
-softwaves 1280x720.svg
-softwaves 1280x800.svg
-softwaves 1280x1024.svg
-softwaves 1600x1200.svg
-softwaves 1920x1080.svg
-softwaves 1920x1200.svg
-softwaves 2560x1440.svg
-softwaves 2560x1600.svg
 EOF
     # *Last* remove background *highest priority* alternatives for active theme
     update-alternatives --remove desktop-background /usr/share/desktop-base/active-theme/wallpaper/contents/images/1920x1080.svg
@@ -44,7 +35,6 @@ emerald
 homeworld
 futureprototype
 moonlight
-softwaves
 EOF
     # *Lastly* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -62,7 +52,6 @@ emerald
 homeworld
 futureprototype
 moonlight
-softwaves
 EOF
     # *Last* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -80,7 +69,6 @@ emerald
 homeworld
 futureprototype
 moonlight
-softwaves
 EOF
     # *Last* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -99,7 +87,6 @@ emerald background.svg
 homeworld background.svg
 futureprototype background.svg
 moonlight background.svg
-softwaves background.svg
 EOF
     # *Last* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -120,8 +107,6 @@ futureprototype 4x3
 futureprototype 16x9
 moonlight 4x3
 moonlight 16x9
-softwaves 4x3
-softwaves 16x9
 EOF
     ## *Lastly* remove *highest priority* alternative
     num_grub_efi_installed=$(dpkg-query --list "grub-efi*" 2> /dev/null | grep "^i" | wc -l)
@@ -152,7 +137,6 @@ EOF
 emerald
 futureprototype
 moonlight
-softwaves
 EOF
     ## *Lastly* remove *highest priority* alternative
     update-alternatives --remove \
