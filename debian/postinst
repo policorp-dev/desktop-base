@@ -66,7 +66,8 @@ if [ "$1" = "configure" ] || [ "$1" = "abort-upgrade" ] || [ "$1" = "abort-remov
             desktop-theme \
             /usr/share/desktop-base/$theme-theme $priority
     done << EOF
-emerald 50
+merini 50
+emerald 40
 EOF
 
     # Use active theme as highest priority for background
