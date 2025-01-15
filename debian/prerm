@@ -34,16 +34,6 @@ lines 1600x1200.svg
 lines 1920x1080.svg
 lines 1920x1200.svg
 lines 2560x1080.svg
-joy 1280x720.svg
-joy 1280x1024.svg
-joy 1600x1200.svg
-joy 1920x1080.svg
-joy 1920x1200.svg
-joy-inksplat 1280x720.svg
-joy-inksplat 1280x1024.svg
-joy-inksplat 1600x1200.svg
-joy-inksplat 1920x1080.svg
-joy-inksplat 1920x1200.svg
 EOF
     # *Last* remove background *highest priority* alternatives for active theme
     update-alternatives --remove desktop-background /usr/share/desktop-base/active-theme/wallpaper/contents/images/1920x1080.svg
@@ -61,8 +51,6 @@ futureprototype
 moonlight
 softwaves
 lines
-joy
-joy-inksplat
 EOF
     # *Lastly* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -82,7 +70,6 @@ futureprototype
 moonlight
 softwaves
 lines
-joy
 EOF
     # *Last* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -102,8 +89,6 @@ futureprototype
 moonlight
 softwaves
 lines
-joy
-joy-inksplat
 EOF
     # *Last* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -125,7 +110,6 @@ moonlight background.svg
 softwaves background.svg
 lines background.svg
 lines background-nologo.svg
-joy background.svg
 EOF
     # *Last* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -150,8 +134,6 @@ softwaves 4x3
 softwaves 16x9
 lines 4x3
 lines 16x9
-joy 4x3
-joy 16x9
 EOF
     ## *Lastly* remove *highest priority* alternative
     num_grub_efi_installed=$(dpkg-query --list "grub-efi*" 2> /dev/null | grep "^i" | wc -l)
@@ -184,8 +166,6 @@ futureprototype
 moonlight
 softwaves
 lines
-joy
-joy-inksplat
 EOF
     ## *Lastly* remove *highest priority* alternative
     update-alternatives --remove \

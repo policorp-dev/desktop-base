@@ -72,8 +72,6 @@ futureprototype 40
 moonlight 40
 softwaves 40
 lines 40
-joy 40
-joy-inksplat 40
 EOF
 
     # Use active theme as highest priority for background
@@ -108,16 +106,6 @@ lines 1600x1200.svg 50
 lines 1920x1080.svg 50
 lines 1920x1200.svg 50
 lines 2560x1080.svg 50
-joy 1280x720.svg 50
-joy 1280x1024.svg 50
-joy 1600x1200.svg 50
-joy 1920x1080.svg 50
-joy 1920x1200.svg 50
-joy-inksplat 1280x720.svg 50
-joy-inksplat 1280x1024.svg 50
-joy-inksplat 1600x1200.svg 50
-joy-inksplat 1920x1080.svg 50
-joy-inksplat 1920x1200.svg 50
 EOF
 
     # Set up an alternative for the XML version of the background
@@ -142,8 +130,6 @@ futureprototype 30
 moonlight 30
 softwaves 30
 lines 30
-joy 30
-joy-inksplat 30
 EOF
 
     # Set up an alternative for the XML version of the lock screen
@@ -168,7 +154,6 @@ futureprototype 30
 moonlight 30
 softwaves 30
 lines 30
-joy 30
 EOF
 
     # Set up an alternative for the wallpaper for Plasma 5/KDE
@@ -192,8 +177,6 @@ futureprototype 30
 moonlight 30
 softwaves 30
 lines 30
-joy 30
-joy-inksplat 30
 EOF
 
     # Login theme
@@ -216,7 +199,6 @@ moonlight background.svg 30
 softwaves background.svg 30
 lines background.svg 30
 lines background-nologo.svg 30
-joy background.svg 30
 EOF
 
     # Set up an alternative for the GRUB background/colors config
@@ -271,8 +253,6 @@ softwaves 4x3 30
 softwaves 16x9 30
 lines 4x3 30
 lines 16x9 30
-joy 4x3 30
-joy 16x9 30
 EOF
 
     # Apply GRUB background update into /boot
