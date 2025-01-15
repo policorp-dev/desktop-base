@@ -69,7 +69,6 @@ if [ "$1" = "configure" ] || [ "$1" = "abort-upgrade" ] || [ "$1" = "abort-remov
 emerald 50
 homeworld 40
 futureprototype 40
-moonlight 40
 EOF
 
     # Use active theme as highest priority for background
@@ -89,7 +88,6 @@ EOF
 emerald 1920x1080.svg 65
 homeworld 1920x1080.svg 50
 futureprototype 1920x1080.svg 50
-moonlight 1920x1080.svg 50
 EOF
 
     # Set up an alternative for the XML version of the background
@@ -111,7 +109,6 @@ EOF
 emerald 40
 homeworld 30
 futureprototype 30
-moonlight 30
 EOF
 
     # Set up an alternative for the XML version of the lock screen
@@ -133,7 +130,6 @@ EOF
 emerald 40
 homeworld 30
 futureprototype 30
-moonlight 30
 EOF
 
     # Set up an alternative for the wallpaper for Plasma 5/KDE
@@ -154,7 +150,6 @@ EOF
 emerald 40
 homeworld 30
 futureprototype 30
-moonlight 30
 EOF
 
     # Login theme
@@ -173,7 +168,6 @@ EOF
 emerald background.svg 40
 homeworld background.svg 30
 futureprototype background.svg 30
-moonlight background.svg 30
 EOF
 
     # Set up an alternative for the GRUB background/colors config
@@ -222,8 +216,6 @@ homeworld 4x3 30
 homeworld 16x9 30
 futureprototype 4x3 30
 futureprototype 16x9 30
-moonlight 4x3 30
-moonlight 16x9 30
 EOF
 
     # Apply GRUB background update into /boot

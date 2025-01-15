@@ -22,8 +22,7 @@ Copyright: 1999, Software in the Public Interest, Inc.
            2010, Ulrich Hansen <uhansen@mainz-online.de>
 License: GPL-2+
 
-Files: moonlight-theme/*
-       homeworld-theme/*
+Files: homeworld-theme/*
        emerald-theme/*
 Copyright: 2014-2022, Juliette Taka Belin <juliette.belin@logilab.fr>
 License: GPL-2+
@@ -33,7 +32,6 @@ Copyright: 2018, Alex Makas <radicalmonday@gmail.com>
 License: GPL-2+
 
 Files: futureprototype-theme/plymouth/futureprototype.script
-       moonlight-theme/plymouth/moonlight.script
 Copyright: 2009 Canonical Ltd.
            2010-2016 Aurélien Couderc <coucouf@debian.org>
            2014-2018 Juliette Taka <juliette.belin@logilab.fr>
@@ -45,15 +43,8 @@ Files: emblems-debian/emblem-debian*
        futureprototype-theme/plymouth/logo*.png
        futureprototype-theme/sources/plymouth/debian.svg
        futureprototype-theme/sources/plymouth/logo.svg
-       moonlight-theme/plymouth/debian.png
        debian-logos/*
 Copyright: 1999, Software in the Public Interest, Inc.
-License: GPL-3+ or CC-BY-SA-3.0
-
-Files: moonlight-theme/plymouth/logo_in_circle.png
-       moonlight-theme/sources/plymouth/logo.svg
-Copyright: 1999, Software in the Public Interest, Inc.
-           2018 Juliette Taka <juliette.belin@logilab.fr>
 License: GPL-3+ or CC-BY-SA-3.0
 
 License: CC-BY-SA-3.0
