@@ -62,6 +62,8 @@ joy-wallpaper_1280x1024.svg
 joy-wallpaper_1920x1080.svg
 joy-wallpaper_1920x1200.svg
 joy-inksplat-wallpaper_1920x1080.svg
+spacefun-wallpaper.svg
+spacefun-wallpaper-widescreen.svg
 EOF
         # Wallpaper XML descriptions (for GNOME)
         while read desktopbackground; do
@@ -78,6 +80,8 @@ EOF
                 /usr/share/images/desktop-base/$background
         done << EOF
 joy-grub.png
+spacefun-grub.png
+spacefun-grub-widescreen.png
 EOF
     fi
 
@@ -95,7 +99,11 @@ EOF
                 desktop-login-background \
                 /usr/share/desktop-base/$theme-theme/login/$background
         done << EOF
+softwaves background.svg
+lines background.svg
+lines background-nologo.svg
 joy background.svg
+spacefun background.svg
 EOF
         # *Last* remove *highest priority* alternative for active theme
         update-alternatives --remove \
