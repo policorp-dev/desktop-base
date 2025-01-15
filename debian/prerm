@@ -29,11 +29,6 @@ softwaves 1920x1080.svg
 softwaves 1920x1200.svg
 softwaves 2560x1440.svg
 softwaves 2560x1600.svg
-lines 1280x1024.svg
-lines 1600x1200.svg
-lines 1920x1080.svg
-lines 1920x1200.svg
-lines 2560x1080.svg
 EOF
     # *Last* remove background *highest priority* alternatives for active theme
     update-alternatives --remove desktop-background /usr/share/desktop-base/active-theme/wallpaper/contents/images/1920x1080.svg
@@ -50,7 +45,6 @@ homeworld
 futureprototype
 moonlight
 softwaves
-lines
 EOF
     # *Lastly* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -69,7 +63,6 @@ homeworld
 futureprototype
 moonlight
 softwaves
-lines
 EOF
     # *Last* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -88,7 +81,6 @@ homeworld
 futureprototype
 moonlight
 softwaves
-lines
 EOF
     # *Last* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -108,8 +100,6 @@ homeworld background.svg
 futureprototype background.svg
 moonlight background.svg
 softwaves background.svg
-lines background.svg
-lines background-nologo.svg
 EOF
     # *Last* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -132,8 +122,6 @@ moonlight 4x3
 moonlight 16x9
 softwaves 4x3
 softwaves 16x9
-lines 4x3
-lines 16x9
 EOF
     ## *Lastly* remove *highest priority* alternative
     num_grub_efi_installed=$(dpkg-query --list "grub-efi*" 2> /dev/null | grep "^i" | wc -l)
@@ -165,7 +153,6 @@ emerald
 futureprototype
 moonlight
 softwaves
-lines
 EOF
     ## *Lastly* remove *highest priority* alternative
     update-alternatives --remove \
