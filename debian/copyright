@@ -22,11 +22,6 @@ Copyright: 1999, Software in the Public Interest, Inc.
            2010, Ulrich Hansen <uhansen@mainz-online.de>
 License: GPL-2+
 
-Files: homeworld-theme/*
-       emerald-theme/*
-Copyright: 2014-2022, Juliette Taka Belin <juliette.belin@logilab.fr>
-License: GPL-2+
-
 Files: emblems-debian/emblem-debian*
        source/salsa-debian-icon.svg
        debian-logos/*
