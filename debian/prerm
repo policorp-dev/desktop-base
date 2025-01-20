@@ -16,7 +16,7 @@ if [ "$1" = "remove" ] || [ "$1" = "deconfigure" ]; then
             desktop-background \
             /usr/share/desktop-base/$theme-theme/wallpaper/contents/images/$filename
     done << EOF
-emerald 1920x1080.svg
+merini 1920x1080.svg
 EOF
     # *Last* remove background *highest priority* alternatives for active theme
     update-alternatives --remove desktop-background /usr/share/desktop-base/active-theme/wallpaper/contents/images/1920x1080.svg
@@ -28,7 +28,7 @@ EOF
             desktop-background.xml \
             /usr/share/desktop-base/$theme-theme/wallpaper/gnome-background.xml
     done << EOF
-emerald
+merini
 EOF
     # *Lastly* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -42,7 +42,7 @@ EOF
             desktop-lockscreen.xml \
             /usr/share/desktop-base/$theme-theme/lockscreen/gnome-background.xml
     done << EOF
-emerald
+merini
 EOF
     # *Last* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -56,7 +56,7 @@ EOF
             desktop-plasma5-wallpaper \
             /usr/share/desktop-base/$theme-theme/wallpaper
     done << EOF
-emerald
+merini
 EOF
     # *Last* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -71,7 +71,7 @@ EOF
             desktop-login-background \
             /usr/share/desktop-base/$theme-theme/login/$background
     done << EOF
-emerald background.svg
+merini background.svg
 EOF
     # *Last* remove *highest priority* alternative for active theme
     update-alternatives --remove \
@@ -84,8 +84,8 @@ EOF
             desktop-grub \
             /usr/share/desktop-base/$theme-theme/grub/grub-$ratio.png
     done << EOF
-emerald 4x3
-emerald 16x9
+merini 4x3
+merini 16x9
 EOF
     ## *Lastly* remove *highest priority* alternative
     num_grub_efi_installed=$(dpkg-query --list "grub-efi*" 2> /dev/null | grep "^i" | wc -l)
@@ -113,7 +113,7 @@ EOF
             desktop-theme \
             /usr/share/desktop-base/$theme-theme
     done << EOF
-emerald
+merini
 EOF
    
 fi
