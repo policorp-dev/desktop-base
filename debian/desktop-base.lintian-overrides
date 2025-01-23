@@ -6,5 +6,5 @@ desktop-base binary: package-contains-empty-directory [usr/share/icons/vendor/64
 desktop-base binary: package-contains-empty-directory [usr/share/icons/vendor/scalable/emblems/]
 
 # We do want the debian in circle logo to be copied for newly created users
-desktop-base: package-contains-file-in-etc-skel [etc/skel/.face.icon]
-desktop-base: package-contains-file-in-etc-skel [etc/skel/.face]
+#desktop-base: package-contains-file-in-etc-skel [etc/skel/.face.icon]
+#desktop-base: package-contains-file-in-etc-skel [etc/skel/.face]
